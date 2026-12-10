@@ -47,7 +47,7 @@ def tab_main():
                                + [pct(f.loc[m, s]) for s in SPL[:5]]) + r" \\")
     write("tab_main.tex", r"""\begin{table*}[t]
 \centering
-\caption{Length-blind (N1) results per split: AUROC per recording and false-positive rate (\%) at the source threshold $\tau$ (nominal 1\%). Mean over folds (S3: pooled-machine folds); deep models averaged over five seeds. S0 is in-distribution; S1 new machine; S2 held-out period; S3 next period; S4 mean of the four factorial cells; S5 approximation of the splits suggested by \protect\citeA{tnani2022smart}. Classical detectors use N1 features unless marked [VMD]; the remaining detectors of the confirmatory family (IF, OCSVM, Mahalanobis and PCA on VMD features, all detectors on N1+VMD features) are included in the tests but not shown.}
+\caption{Length-blind (N1) results per split: AUROC per recording and false-positive rate (\%) at the source threshold $\tau$ (nominal 1\%). Mean over folds (S3: pooled-machine folds); deep models averaged over five seeds. S0 is in-distribution; S1 new machine; S2 held-out period; S3 next period; S4 pooled test set of the four factorial cells (in-distribution and shifted together; cells in Table~\ref{tab:s4}); S5 approximation of the splits suggested by \protect\citeA{tnani2022smart}. IF: isolation forest. Classical detectors use N1 features unless marked [VMD]; all 21 detectors of the confirmatory family are in Table~\ref{tab:full}.}
 \label{tab:main}
 \small
 \begin{tabular}{l rrrrrr rrrrr}
@@ -127,8 +127,46 @@ Method & none & $k$=5 & a\_batch & a\_clean & none & $k$=5 & a\_batch & a\_clean
 """)
 
 
+FULL = ["IF", "OCSVM", "LOF", "kNN", "Mahalanobis", "PCA"]
+
+
+def tab_full():
+    r = pd.read_csv(B / "riepilogo_metodo_split.csv")
+    r = r[r.cond == "N1"]
+    a = r.pivot_table(index="method", columns="split", values="auroc")
+    f = r.pivot_table(index="method", columns="split", values="fpr_tau")
+    g = r.pivot_table(index="method", columns="split", values="auprc_gain")
+    rows = []
+    for fs in ["", " [VMD]", " [N1+VMD]"]:
+        rows.append(r"\hline")
+        for m0 in FULL:
+            m = m0 + fs
+            rows.append(" & ".join([m] + [f3(a.loc[m, s]) for s in SPL] + [pct(f.loc[m, s]) for s in SPL[:5]]
+                                   + [f3(g.loc[m, s]) for s in SPL[:4]]) + r" \\")
+    rows.append(r"\hline")
+    for m in ["CAE1D", "DeepSVDD", "GANomaly", "RMS (banale)"]:
+        rows.append(" & ".join([NAME.get(m, m)] + [f3(a.loc[m, s]) for s in SPL] + [pct(f.loc[m, s]) for s in SPL[:5]]
+                               + [f3(g.loc[m, s]) for s in SPL[:4]]) + r" \\")
+    write("tab_full.tex", r"""\begin{table*}[t]
+\centering
+\caption{All 21 detectors of the confirmatory family and the RMS baseline under N1 (same aggregation as Table~\ref{tab:main}): AUROC, FPR($\tau$) in \% and AUPRC gain over prevalence. Feature sets: N1 (none), [VMD], [N1+VMD].}
+\label{tab:full}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{l rrrrrr rrrrr rrrr}
+\hline\hline
+ & \multicolumn{6}{c}{AUROC} & \multicolumn{5}{c}{FPR($\tau$) [\%]} & \multicolumn{4}{c}{AUPRC gain} \\
+Method & S0 & S1 & S2 & S3 & S4 & S5 & S0 & S1 & S2 & S3 & S4 & S0 & S1 & S2 & S3 \\
+""" + "\n".join(rows) + r"""
+\hline\hline
+\end{tabular}
+\end{table*}
+""")
+
+
 if __name__ == "__main__":
     tab_main()
     tab_s4()
     tab_adapt()
+    tab_full()
     print("ok")
