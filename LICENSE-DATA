@@ -1,0 +1,9 @@
+The split files in splits/ and the result files in risultati/ are licensed under
+the Creative Commons Attribution 4.0 International License (CC-BY-4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Copyright (c) 2026 Francesco Morgan Bono, Simone Cinquemani
+
+They are derived from the Bosch CNC Machining Dataset
+(https://github.com/boschresearch/CNC_Machining), also released under CC-BY-4.0,
+which is not redistributed here.

@@ -1,0 +1,4 @@
+shift,split,n_metodi,auroc_ID,auroc_OOD,calo_medio,metodi_in_calo,p,r_rb,p_holm
+macchina,S1_lomo,21,0.8617,0.6644,0.1973,20,9.537e-07,0.9913,2.861e-06
+periodo,S2_lopo,21,0.8617,0.7875,0.07421,20,6.533e-05,0.8701,0.0001307
+futuro,S3_forward,21,0.8617,0.8034,0.05833,17,0.002439,0.6797,0.002439

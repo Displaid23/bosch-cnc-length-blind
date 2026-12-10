@@ -1,0 +1,4 @@
+seed,fold,n_win,auroc_finestra,auroc_registrazione,auroc_durata_registrazione
+0,target_M01,93704,0.3398,0.3801,0.6200
+0,target_M02,110938,0.5398,0.7449,0.6401
+0,target_M03,93678,0.6274,0.7354,0.7413

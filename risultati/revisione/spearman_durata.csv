@@ -1,0 +1,46 @@
+fold,method,livello,n_gruppi,rho_medio
+rep0,LOF,OP,15,-0.0609
+rep0,LOF,OPxmacchina,42,-0.0341
+rep0,LOF,OPxmacchinaxperiodo,31,-0.1388
+rep0,RMS (banale),OP,15,-0.3062
+rep0,RMS (banale),OPxmacchina,42,0.0296
+rep0,RMS (banale),OPxmacchinaxperiodo,31,-0.1843
+rep0,kNN,OP,15,-0.2273
+rep0,kNN,OPxmacchina,42,-0.0347
+rep0,kNN,OPxmacchinaxperiodo,31,-0.1458
+rep1,LOF,OP,15,-0.0337
+rep1,LOF,OPxmacchina,42,-0.0283
+rep1,LOF,OPxmacchinaxperiodo,30,-0.2130
+rep1,RMS (banale),OP,15,-0.3331
+rep1,RMS (banale),OPxmacchina,42,-0.0300
+rep1,RMS (banale),OPxmacchinaxperiodo,30,0.0407
+rep1,kNN,OP,15,-0.2321
+rep1,kNN,OPxmacchina,42,0.0062
+rep1,kNN,OPxmacchinaxperiodo,30,-0.1937
+rep2,LOF,OP,15,-0.1494
+rep2,LOF,OPxmacchina,42,-0.0579
+rep2,LOF,OPxmacchinaxperiodo,32,-0.1140
+rep2,RMS (banale),OP,15,-0.3568
+rep2,RMS (banale),OPxmacchina,42,-0.0700
+rep2,RMS (banale),OPxmacchinaxperiodo,32,-0.1067
+rep2,kNN,OP,15,-0.2638
+rep2,kNN,OPxmacchina,42,0.0095
+rep2,kNN,OPxmacchinaxperiodo,32,-0.0913
+rep3,LOF,OP,15,-0.0972
+rep3,LOF,OPxmacchina,42,-0.0537
+rep3,LOF,OPxmacchinaxperiodo,31,-0.1935
+rep3,RMS (banale),OP,15,-0.3136
+rep3,RMS (banale),OPxmacchina,42,0.0355
+rep3,RMS (banale),OPxmacchinaxperiodo,31,0.0919
+rep3,kNN,OP,15,-0.2228
+rep3,kNN,OPxmacchina,42,-0.0122
+rep3,kNN,OPxmacchinaxperiodo,31,-0.1888
+rep4,LOF,OP,15,-0.0938
+rep4,LOF,OPxmacchina,42,-0.0188
+rep4,LOF,OPxmacchinaxperiodo,32,-0.0700
+rep4,RMS (banale),OP,15,-0.3182
+rep4,RMS (banale),OPxmacchina,42,-0.0104
+rep4,RMS (banale),OPxmacchinaxperiodo,32,-0.0460
+rep4,kNN,OP,15,-0.2310
+rep4,kNN,OPxmacchina,42,0.0066
+rep4,kNN,OPxmacchinaxperiodo,32,-0.2015

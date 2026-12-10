@@ -1,0 +1,34 @@
+key,work,year,peer_reviewed,setting,split_unit,held_out_domain,length_control,metric,headline
+tnani2022efficient,Tnani et al.,2022,yes,FS,fixed domain split,M+O+T combined,U,F1,0.90
+biegel2024ssmspc,Biegel et al.,2024,yes,SS,random (machines merged),none,n.r.,AUROC,1.00
+kloska2023expert,Kloska et al.,2023,yes,SS,random (normals),none,n.r.,F1,0.54
+gubernatorov2024gearbox,Gubernatorov & Gavrilenkov,2024,yes,SUP,n.r.,none,n.r.,Acc,0.84
+martinezarellano2025frugal,Martínez-Arellano & Ratchev,2025,yes,SUP,per-OP random; M01+M02 to M03,M,U,Acc,0.84-0.98
+martiri2024cnn,Martiri et al.,2024,yes,SUP,random,none,n.r.,Acc,~1.00
+cekik2025roughlstm,Çekik & Turan (AS),2025,yes,SUP,window (overlapping),none,U,Acc,0.94
+cekik2025bsj,Çekik & Turan (BSJ),2025,yes,SUP,n.r.,none,n.r.,Acc,0.95
+stepanic2024ann,Stepanić et al.,2024,yes,SUP,single sample,none,U,Acc,0.96
+erbay2024synthetic,Erbay & Erbay,2024,yes,SUP,segment,none,U,Acc,0.99
+lyu2025kd,Lyu & Li,2025,yes,SUP,window (unit n.r.),none,U,Acc,0.999
+wan2025comparing,Wan et al. (IAI),2025,yes,SUP,window (overlapping),none,U,Bal. acc,0.985
+kolar2025toolwear,Kolar et al.,2025,yes,SUP,CV on mixed data,none,n.r.,Acc,0.99
+bilgin2026feature,Bilgin,2026,yes,SUP,CV (undersampled),none,n.r.,Acc,0.91
+chouk2026toolstate,Chouk et al.,2026,yes,SUP,recording (grouped CV),none,U,AUROC (window),0.93
+garlapati2026usl,Garlapati et al.,2026,yes,SUP,recording,none,n.r.,Acc,0.87
+srivastava2026flchain,Srivastava et al.,2026,yes,SUP,window (mixed clients),none,U,Acc,0.93
+yang2026fedmus,Yang et al. (FeDMus),2026,yes,SUP,n.r. (clients = machines),none,E,Bal. acc,0.93
+rasaq2026secure,Rasaq et al.,2026,yes,SUP,recording (random),none,E,AUROC,0.95
+xu2024apfed,Xu et al.,2024,yes,SUP,window (random),none,U,Acc,0.94
+dai2024fedcfc,Dai & Tan,2024,yes,SUP,n.r.,none,n.r.,Acc,0.90
+eldele2025unifault,Eldele et al. (UniFault),2025,no,FS,n.r.,none,n.r.,Acc,0.98
+kim2025underfsl,Kim et al. (UnderFSL),2025,yes,FS,M01 to M01-M03 (OP07),M (partial),n.r.,Macro-F1,0.96
+li2025tsga,Li et al. (TSGA),2025,yes,FS,by operation,O,U,Acc,0.80
+wan2026pifsl,Wan et al. (PI-FSL),2026,yes,FS,domain pairs,M; O,n.r.,F1,0.91-0.96
+kim2026residual,Kim et al. (Access),2026,yes,SUP,LOMO (recording-disjoint),M,n.r.,Macro-F1,+0.07 to +0.14 (delta)
+markovic2026synthetic,Marković et al.,2026,yes,SUP,M01+M03 to M02,M,U,Recall,0.72-1.00
+jourdan2023conceptdrift,Jourdan et al.,2023,yes,SUP,random windows + drift stream,M; T (separate),U,F1,0.65 / 0.41
+lee2025contrastiveDG,Lee et al.,2025,yes,SS,LOMO; leave-one-OP-out,M; O,n.r.,AUROC,0.96
+wiesner2025sampling,Wiesner & Schirmeier,2025,yes,SS,period split of Tnani (2022),T (single split),U,AUROC (max),0.997
+nam2026morletdb,Nam & Maslo (MorletDB),2026,no,training-free,frozen protocol,T (history),measured,AUROC,0.93 (duration 0.98)
+enang2026privacy,Enang et al.,2026,no,SUP,recording; LOMO; later periods,M; T,C,PR-AUC,0.80 / 0.90
+this,This work,2026,-,SS,recording; LOMO/LOPO/forward/2x2,M; T; M x T,C,AUROC; AUPRC; FPR(tau),0.84-0.90 (adapted RMS)

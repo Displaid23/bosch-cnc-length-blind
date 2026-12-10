@@ -1,0 +1,6 @@
+# fine riga LF: gli hash in splits/MANIFEST.csv sono calcolati sui file LF
+*.csv text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+# l'inventario e' hashato in MANIFEST.csv con fine riga CRLF (generato su Windows): byte preservati
+risultati/inventario.csv -text
