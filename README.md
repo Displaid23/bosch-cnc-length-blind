@@ -62,6 +62,7 @@ Run from the repository root, one GPU job at a time. Each script documents its i
    - classical: `src/run_classic.py --cond N1 N0`, then `--cond VMD N1+VMD`; `--tn` and `--coral` for feature-level adaptation;
    - deep (five seeds each): `src/run_deep.py --seeds 0 1 2 3 4`, `src/run_deep2.py --seeds 0 1 2 3 4` (USAD, PatchCore), `src/run_dtw_erm.py dtw|erm --seeds 0 1 2 3 4`;
    - AdaBN variant of the deep models: `src/run_adabn.py`, then `--riepilogo`.
+   - spectral-shape detector with within-unit covariance (SWC, `OBR` in the code): `src/run_obr.py feat`, `dev` (S2 and S3 only), then `final --lam 0.5`;
 4. **Adaptation and summaries:** `src/adapt.py`, `src/summarize.py`.
 5. **Confirmatory tests H2–H5:** `src/tests_formali.py`.
 6. **Sensitivity analyses:** `src/sensitivity.py feats|classic|compare|n3|rumore`.

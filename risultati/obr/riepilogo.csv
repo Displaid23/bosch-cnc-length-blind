@@ -1,0 +1,61 @@
+split,method,strategy,auroc,fpr_tau,tpr_tau
+S0_random,OBR l=0.5,a_batch,0.8897,0.0085,0.1200
+S0_random,OBR l=0.5,none,0.8957,0.0055,0.1914
+S0_random,OBR-Hz l=0.5,a_batch,0.8918,0.0068,0.0943
+S0_random,OBR-Hz l=0.5,none,0.8941,0.0047,0.1714
+S0_random,OBR-pooled l=0.5,a_batch,0.9343,0.0093,0.3486
+S0_random,OBR-pooled l=0.5,none,0.9286,0.0131,0.4971
+S0_random,OBR-spec,a_batch,0.8644,0.0097,0.2143
+S0_random,OBR-spec,none,0.8750,0.0119,0.3171
+S0_random,RMS (banale),a_batch,0.8338,0.0042,0.0486
+S0_random,RMS (banale),none,0.8308,0.0123,0.2029
+S1_lomo,OBR l=0.5,a_batch,0.8492,0.0214,0.1627
+S1_lomo,OBR l=0.5,none,0.7686,0.1051,0.3802
+S1_lomo,OBR-Hz l=0.5,a_batch,0.8598,0.0210,0.1772
+S1_lomo,OBR-Hz l=0.5,none,0.7631,0.1042,0.4394
+S1_lomo,OBR-pooled l=0.5,a_batch,0.8390,0.0047,0.1351
+S1_lomo,OBR-pooled l=0.5,none,0.6364,0.4097,0.4779
+S1_lomo,OBR-spec,a_batch,0.7897,0.0298,0.1852
+S1_lomo,OBR-spec,none,0.6349,0.3515,0.5203
+S1_lomo,RMS (banale),a_batch,0.8741,0.0340,0.3493
+S1_lomo,RMS (banale),none,0.8730,0.0185,0.1678
+S2_lopo,OBR l=0.5,a_batch,0.9211,0.0102,0.2926
+S2_lopo,OBR l=0.5,none,0.8958,0.0466,0.1204
+S2_lopo,OBR-Hz l=0.5,a_batch,0.9232,0.0130,0.3423
+S2_lopo,OBR-Hz l=0.5,none,0.8977,0.0343,0.3019
+S2_lopo,OBR-pooled l=0.5,a_batch,0.8615,0.0161,0.2996
+S2_lopo,OBR-pooled l=0.5,none,0.8365,0.1258,0.5575
+S2_lopo,OBR-spec,a_batch,0.8046,0.0228,0.3095
+S2_lopo,OBR-spec,none,0.7511,0.0739,0.2755
+S2_lopo,RMS (banale),a_batch,0.9120,0.0147,0.3404
+S2_lopo,RMS (banale),none,0.8946,0.0288,0.2165
+S3_forward,OBR l=0.5,a_batch,0.9351,0.0183,0.4556
+S3_forward,OBR l=0.5,none,0.8753,0.1586,0.4443
+S3_forward,OBR-Hz l=0.5,a_batch,0.9411,0.0182,0.5162
+S3_forward,OBR-Hz l=0.5,none,0.8746,0.1647,0.5289
+S3_forward,OBR-pooled l=0.5,a_batch,0.9272,0.0266,0.6135
+S3_forward,OBR-pooled l=0.5,none,0.8246,0.2641,0.6185
+S3_forward,OBR-spec,a_batch,0.7928,0.0031,0.0758
+S3_forward,OBR-spec,none,0.6906,0.1271,0.2576
+S3_forward,RMS (banale),a_batch,0.8706,0.0267,0.5124
+S3_forward,RMS (banale),none,0.8733,0.1119,0.5128
+S4_factorial,OBR l=0.5,a_batch,0.9123,0.0305,0.3440
+S4_factorial,OBR l=0.5,none,0.8345,0.1719,0.5815
+S4_factorial,OBR-Hz l=0.5,a_batch,0.9174,0.0346,0.3635
+S4_factorial,OBR-Hz l=0.5,none,0.8256,0.1806,0.5075
+S4_factorial,OBR-pooled l=0.5,a_batch,0.9002,0.0247,0.3504
+S4_factorial,OBR-pooled l=0.5,none,0.7037,0.4394,0.6809
+S4_factorial,OBR-spec,a_batch,0.8687,0.0188,0.3586
+S4_factorial,OBR-spec,none,0.7420,0.1351,0.3568
+S4_factorial,RMS (banale),a_batch,0.8909,0.0531,0.4579
+S4_factorial,RMS (banale),none,0.8986,0.0566,0.4180
+S5_tnani,OBR l=0.5,a_batch,0.8711,0.0051,0.0593
+S5_tnani,OBR l=0.5,none,0.8075,0.0875,0.2764
+S5_tnani,OBR-Hz l=0.5,a_batch,0.8744,0.0056,0.1363
+S5_tnani,OBR-Hz l=0.5,none,0.8130,0.0740,0.2531
+S5_tnani,OBR-pooled l=0.5,a_batch,0.8361,0.0199,0.3092
+S5_tnani,OBR-pooled l=0.5,none,0.8093,0.2100,0.4248
+S5_tnani,OBR-spec,a_batch,0.7465,0.0094,0.1158
+S5_tnani,OBR-spec,none,0.6995,0.1064,0.1941
+S5_tnani,RMS (banale),a_batch,0.8401,0.0204,0.2459
+S5_tnani,RMS (banale),none,0.8126,0.0352,0.3172

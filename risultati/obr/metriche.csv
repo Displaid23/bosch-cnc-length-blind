@@ -1,0 +1,471 @@
+split,fold,cell,method,strategy,fpr_tau,tpr_tau,n_good,n_bad,auroc
+S0_random,rep0,tutto,RMS (banale),none,0.0106,0.2000,472,70,0.8416
+S0_random,rep0,tutto,RMS (banale),a_batch,0.0000,0.0143,472,70,0.8401
+S0_random,rep0,tutto,OBR-spec,none,0.0085,0.3714,472,70,0.8883
+S0_random,rep0,tutto,OBR-spec,a_batch,0.0042,0.2429,472,70,0.8789
+S0_random,rep0,tutto,OBR l=0.5,none,0.0064,0.1429,472,70,0.9124
+S0_random,rep0,tutto,OBR l=0.5,a_batch,0.0085,0.1286,472,70,0.8959
+S0_random,rep0,tutto,OBR-Hz l=0.5,none,0.0042,0.0714,472,70,0.9116
+S0_random,rep0,tutto,OBR-Hz l=0.5,a_batch,0.0042,0.0429,472,70,0.8971
+S0_random,rep0,tutto,OBR-pooled l=0.5,none,0.0127,0.5000,472,70,0.9441
+S0_random,rep0,tutto,OBR-pooled l=0.5,a_batch,0.0085,0.4143,472,70,0.9356
+S0_random,rep1,tutto,RMS (banale),none,0.0042,0.1286,472,70,0.8245
+S0_random,rep1,tutto,RMS (banale),a_batch,0.0000,0.0143,472,70,0.8322
+S0_random,rep1,tutto,OBR-spec,none,0.0169,0.3714,472,70,0.8649
+S0_random,rep1,tutto,OBR-spec,a_batch,0.0212,0.2857,472,70,0.8492
+S0_random,rep1,tutto,OBR l=0.5,none,0.0085,0.2714,472,70,0.8915
+S0_random,rep1,tutto,OBR l=0.5,a_batch,0.0106,0.1571,472,70,0.8902
+S0_random,rep1,tutto,OBR-Hz l=0.5,none,0.0064,0.2143,472,70,0.8870
+S0_random,rep1,tutto,OBR-Hz l=0.5,a_batch,0.0064,0.1286,472,70,0.8933
+S0_random,rep1,tutto,OBR-pooled l=0.5,none,0.0169,0.5714,472,70,0.9245
+S0_random,rep1,tutto,OBR-pooled l=0.5,a_batch,0.0127,0.4000,472,70,0.9314
+S0_random,rep2,tutto,RMS (banale),none,0.0169,0.2143,472,70,0.8385
+S0_random,rep2,tutto,RMS (banale),a_batch,0.0021,0.0143,472,70,0.8358
+S0_random,rep2,tutto,OBR-spec,none,0.0106,0.3571,472,70,0.8849
+S0_random,rep2,tutto,OBR-spec,a_batch,0.0127,0.3000,472,70,0.8663
+S0_random,rep2,tutto,OBR l=0.5,none,0.0064,0.0714,472,70,0.8980
+S0_random,rep2,tutto,OBR l=0.5,a_batch,0.0064,0.0143,472,70,0.8867
+S0_random,rep2,tutto,OBR-Hz l=0.5,none,0.0064,0.1143,472,70,0.8958
+S0_random,rep2,tutto,OBR-Hz l=0.5,a_batch,0.0064,0.0286,472,70,0.8880
+S0_random,rep2,tutto,OBR-pooled l=0.5,none,0.0106,0.5000,472,70,0.9346
+S0_random,rep2,tutto,OBR-pooled l=0.5,a_batch,0.0106,0.3429,472,70,0.9281
+S0_random,rep3,tutto,RMS (banale),none,0.0127,0.2429,472,70,0.8246
+S0_random,rep3,tutto,RMS (banale),a_batch,0.0169,0.1571,472,70,0.8322
+S0_random,rep3,tutto,OBR-spec,none,0.0106,0.3429,472,70,0.8643
+S0_random,rep3,tutto,OBR-spec,a_batch,0.0106,0.2286,472,70,0.8671
+S0_random,rep3,tutto,OBR l=0.5,none,0.0021,0.2857,472,70,0.8908
+S0_random,rep3,tutto,OBR l=0.5,a_batch,0.0106,0.1143,472,70,0.8968
+S0_random,rep3,tutto,OBR-Hz l=0.5,none,0.0021,0.2571,472,70,0.8870
+S0_random,rep3,tutto,OBR-Hz l=0.5,a_batch,0.0064,0.1000,472,70,0.8974
+S0_random,rep3,tutto,OBR-pooled l=0.5,none,0.0169,0.4571,472,70,0.9161
+S0_random,rep3,tutto,OBR-pooled l=0.5,a_batch,0.0064,0.3429,472,70,0.9379
+S0_random,rep4,tutto,RMS (banale),none,0.0169,0.2286,472,70,0.8248
+S0_random,rep4,tutto,RMS (banale),a_batch,0.0021,0.0429,472,70,0.8288
+S0_random,rep4,tutto,OBR-spec,none,0.0127,0.1429,472,70,0.8724
+S0_random,rep4,tutto,OBR-spec,a_batch,0.0000,0.0143,472,70,0.8603
+S0_random,rep4,tutto,OBR l=0.5,none,0.0042,0.1857,472,70,0.8857
+S0_random,rep4,tutto,OBR l=0.5,a_batch,0.0064,0.1857,472,70,0.8788
+S0_random,rep4,tutto,OBR-Hz l=0.5,none,0.0042,0.2000,472,70,0.8894
+S0_random,rep4,tutto,OBR-Hz l=0.5,a_batch,0.0106,0.1714,472,70,0.8833
+S0_random,rep4,tutto,OBR-pooled l=0.5,none,0.0085,0.4571,472,70,0.9237
+S0_random,rep4,tutto,OBR-pooled l=0.5,a_batch,0.0085,0.2429,472,70,0.9385
+S1_lomo,target_M01,tutto,RMS (banale),none,0.0124,0.0588,485,34,0.9028
+S1_lomo,target_M01,tutto,RMS (banale),a_batch,0.0227,0.5294,485,34,0.9052
+S1_lomo,target_M01,tutto,OBR-spec,none,0.2474,0.2647,485,34,0.5158
+S1_lomo,target_M01,tutto,OBR-spec,a_batch,0.0124,0.0000,485,34,0.7814
+S1_lomo,target_M01,tutto,OBR l=0.5,none,0.0577,0.0294,485,34,0.7440
+S1_lomo,target_M01,tutto,OBR l=0.5,a_batch,0.0124,0.1176,485,34,0.8870
+S1_lomo,target_M01,tutto,OBR-Hz l=0.5,none,0.0680,0.0588,485,34,0.7415
+S1_lomo,target_M01,tutto,OBR-Hz l=0.5,a_batch,0.0144,0.2353,485,34,0.9138
+S1_lomo,target_M01,tutto,OBR-pooled l=0.5,none,0.4825,0.4706,485,34,0.6036
+S1_lomo,target_M01,tutto,OBR-pooled l=0.5,a_batch,0.0124,0.2941,485,34,0.8878
+S1_lomo,target_M02,tutto,RMS (banale),none,0.0357,0.2222,617,27,0.8514
+S1_lomo,target_M02,tutto,RMS (banale),a_batch,0.0794,0.5185,617,27,0.9102
+S1_lomo,target_M02,tutto,OBR-spec,none,0.4976,0.8519,617,27,0.7209
+S1_lomo,target_M02,tutto,OBR-spec,a_batch,0.0486,0.3333,617,27,0.8394
+S1_lomo,target_M02,tutto,OBR l=0.5,none,0.1442,0.5556,617,27,0.8295
+S1_lomo,target_M02,tutto,OBR l=0.5,a_batch,0.0519,0.3704,617,27,0.8633
+S1_lomo,target_M02,tutto,OBR-Hz l=0.5,none,0.1313,0.5926,617,27,0.8095
+S1_lomo,target_M02,tutto,OBR-Hz l=0.5,a_batch,0.0486,0.2963,617,27,0.8678
+S1_lomo,target_M02,tutto,OBR-pooled l=0.5,none,0.2561,0.5185,617,27,0.6786
+S1_lomo,target_M02,tutto,OBR-pooled l=0.5,a_batch,0.0016,0.1111,617,27,0.8382
+S1_lomo,target_M03,tutto,RMS (banale),none,0.0075,0.2222,530,9,0.8648
+S1_lomo,target_M03,tutto,RMS (banale),a_batch,0.0000,0.0000,530,9,0.8069
+S1_lomo,target_M03,tutto,OBR-spec,none,0.3094,0.4444,530,9,0.6679
+S1_lomo,target_M03,tutto,OBR-spec,a_batch,0.0283,0.2222,530,9,0.7482
+S1_lomo,target_M03,tutto,OBR l=0.5,none,0.1132,0.5556,530,9,0.7323
+S1_lomo,target_M03,tutto,OBR l=0.5,a_batch,0.0000,0.0000,530,9,0.7973
+S1_lomo,target_M03,tutto,OBR-Hz l=0.5,none,0.1132,0.6667,530,9,0.7382
+S1_lomo,target_M03,tutto,OBR-Hz l=0.5,a_batch,0.0000,0.0000,530,9,0.7979
+S1_lomo,target_M03,tutto,OBR-pooled l=0.5,none,0.4906,0.4444,530,9,0.6270
+S1_lomo,target_M03,tutto,OBR-pooled l=0.5,a_batch,0.0000,0.0000,530,9,0.7910
+S2_lopo,target_Feb_2019,tutto,RMS (banale),none,0.0000,0.1538,85,39,0.9442
+S2_lopo,target_Feb_2019,tutto,RMS (banale),a_batch,0.0000,0.2821,85,39,0.9134
+S2_lopo,target_Feb_2019,tutto,OBR-spec,none,0.0941,0.1795,85,39,0.6896
+S2_lopo,target_Feb_2019,tutto,OBR-spec,a_batch,0.0118,0.0256,85,39,0.7270
+S2_lopo,target_Feb_2019,tutto,OBR l=0.5,none,0.0000,0.1026,85,39,0.9436
+S2_lopo,target_Feb_2019,tutto,OBR l=0.5,a_batch,0.0000,0.0513,85,39,0.9493
+S2_lopo,target_Feb_2019,tutto,OBR-Hz l=0.5,none,0.0000,0.1026,85,39,0.9318
+S2_lopo,target_Feb_2019,tutto,OBR-Hz l=0.5,a_batch,0.0000,0.0000,85,39,0.9413
+S2_lopo,target_Feb_2019,tutto,OBR-pooled l=0.5,none,0.0941,0.6667,85,39,0.8633
+S2_lopo,target_Feb_2019,tutto,OBR-pooled l=0.5,a_batch,0.0000,0.0000,85,39,0.8695
+S2_lopo,target_Aug_2019,tutto,RMS (banale),none,0.0000,0.1429,724,14,0.7991
+S2_lopo,target_Aug_2019,tutto,RMS (banale),a_batch,0.0677,0.3571,724,14,0.8691
+S2_lopo,target_Aug_2019,tutto,OBR-spec,none,0.0373,0.2143,724,14,0.6481
+S2_lopo,target_Aug_2019,tutto,OBR-spec,a_batch,0.0055,0.1429,724,14,0.6721
+S2_lopo,target_Aug_2019,tutto,OBR l=0.5,none,0.0041,0.1429,724,14,0.7984
+S2_lopo,target_Aug_2019,tutto,OBR l=0.5,a_batch,0.0511,0.2857,724,14,0.8377
+S2_lopo,target_Aug_2019,tutto,OBR-Hz l=0.5,none,0.0249,0.2857,724,14,0.7810
+S2_lopo,target_Aug_2019,tutto,OBR-Hz l=0.5,a_batch,0.0622,0.2857,724,14,0.8345
+S2_lopo,target_Aug_2019,tutto,OBR-pooled l=0.5,none,0.1022,0.2857,724,14,0.6941
+S2_lopo,target_Aug_2019,tutto,OBR-pooled l=0.5,a_batch,0.0000,0.1429,724,14,0.7811
+S2_lopo,target_Feb_2020,tutto,RMS (banale),none,0.0515,,272,0,
+S2_lopo,target_Feb_2020,tutto,RMS (banale),a_batch,0.0074,,272,0,
+S2_lopo,target_Feb_2020,tutto,OBR-spec,none,0.0478,,272,0,
+S2_lopo,target_Feb_2020,tutto,OBR-spec,a_batch,0.0000,,272,0,
+S2_lopo,target_Feb_2020,tutto,OBR l=0.5,none,0.0257,,272,0,
+S2_lopo,target_Feb_2020,tutto,OBR l=0.5,a_batch,0.0000,,272,0,
+S2_lopo,target_Feb_2020,tutto,OBR-Hz l=0.5,none,0.0221,,272,0,
+S2_lopo,target_Feb_2020,tutto,OBR-Hz l=0.5,a_batch,0.0000,,272,0,
+S2_lopo,target_Feb_2020,tutto,OBR-pooled l=0.5,none,0.1176,,272,0,
+S2_lopo,target_Feb_2020,tutto,OBR-pooled l=0.5,a_batch,0.0000,,272,0,
+S2_lopo,target_Aug_2020,tutto,RMS (banale),none,0.1212,,99,0,
+S2_lopo,target_Aug_2020,tutto,RMS (banale),a_batch,0.0101,,99,0,
+S2_lopo,target_Aug_2020,tutto,OBR-spec,none,0.2020,,99,0,
+S2_lopo,target_Aug_2020,tutto,OBR-spec,a_batch,0.0303,,99,0,
+S2_lopo,target_Aug_2020,tutto,OBR l=0.5,none,0.2323,,99,0,
+S2_lopo,target_Aug_2020,tutto,OBR l=0.5,a_batch,0.0101,,99,0,
+S2_lopo,target_Aug_2020,tutto,OBR-Hz l=0.5,none,0.1414,,99,0,
+S2_lopo,target_Aug_2020,tutto,OBR-Hz l=0.5,a_batch,0.0101,,99,0,
+S2_lopo,target_Aug_2020,tutto,OBR-pooled l=0.5,none,0.2525,,99,0,
+S2_lopo,target_Aug_2020,tutto,OBR-pooled l=0.5,a_batch,0.0404,,99,0,
+S2_lopo,target_Feb_2021,tutto,RMS (banale),none,0.0000,0.1250,341,8,0.9380
+S2_lopo,target_Feb_2021,tutto,RMS (banale),a_batch,0.0029,0.5000,341,8,0.9747
+S2_lopo,target_Feb_2021,tutto,OBR-spec,none,0.0440,0.3750,341,8,0.8207
+S2_lopo,target_Feb_2021,tutto,OBR-spec,a_batch,0.0440,0.6250,341,8,0.9315
+S2_lopo,target_Feb_2021,tutto,OBR l=0.5,none,0.0176,0.1250,341,8,0.9304
+S2_lopo,target_Feb_2021,tutto,OBR l=0.5,a_batch,0.0000,0.5000,341,8,0.9886
+S2_lopo,target_Feb_2021,tutto,OBR-Hz l=0.5,none,0.0176,0.3750,341,8,0.9490
+S2_lopo,target_Feb_2021,tutto,OBR-Hz l=0.5,a_batch,0.0059,0.7500,341,8,0.9919
+S2_lopo,target_Feb_2021,tutto,OBR-pooled l=0.5,none,0.0440,0.5000,341,8,0.9278
+S2_lopo,target_Feb_2021,tutto,OBR-pooled l=0.5,a_batch,0.0293,0.5000,341,8,0.9564
+S2_lopo,target_Aug_2021,tutto,RMS (banale),none,0.0000,0.4444,111,9,0.8969
+S2_lopo,target_Aug_2021,tutto,RMS (banale),a_batch,0.0000,0.2222,111,9,0.8909
+S2_lopo,target_Aug_2021,tutto,OBR-spec,none,0.0180,0.3333,111,9,0.8458
+S2_lopo,target_Aug_2021,tutto,OBR-spec,a_batch,0.0450,0.4444,111,9,0.8879
+S2_lopo,target_Aug_2021,tutto,OBR l=0.5,none,0.0000,0.1111,111,9,0.9109
+S2_lopo,target_Aug_2021,tutto,OBR l=0.5,a_batch,0.0000,0.3333,111,9,0.9089
+S2_lopo,target_Aug_2021,tutto,OBR-Hz l=0.5,none,0.0000,0.4444,111,9,0.9289
+S2_lopo,target_Aug_2021,tutto,OBR-Hz l=0.5,a_batch,0.0000,0.3333,111,9,0.9249
+S2_lopo,target_Aug_2021,tutto,OBR-pooled l=0.5,none,0.1441,0.7778,111,9,0.8609
+S2_lopo,target_Aug_2021,tutto,OBR-pooled l=0.5,a_batch,0.0270,0.5556,111,9,0.8388
+S3_forward,all_to_Aug_2019,tutto,RMS (banale),none,0.3564,0.7857,724,14,0.7954
+S3_forward,all_to_Aug_2019,tutto,RMS (banale),a_batch,0.1381,0.7143,724,14,0.8691
+S3_forward,all_to_Aug_2019,tutto,OBR-spec,none,0.0000,0.0000,724,14,0.5000
+S3_forward,all_to_Aug_2019,tutto,OBR-spec,a_batch,0.0000,0.0000,724,14,0.5000
+S3_forward,all_to_Aug_2019,tutto,OBR l=0.5,none,0.3260,0.6429,724,14,0.7908
+S3_forward,all_to_Aug_2019,tutto,OBR l=0.5,a_batch,0.1381,0.7143,724,14,0.8691
+S3_forward,all_to_Aug_2019,tutto,OBR-Hz l=0.5,none,0.3260,0.6429,724,14,0.7908
+S3_forward,all_to_Aug_2019,tutto,OBR-Hz l=0.5,a_batch,0.1381,0.7143,724,14,0.8691
+S3_forward,all_to_Aug_2019,tutto,OBR-pooled l=0.5,none,0.3260,0.6429,724,14,0.7908
+S3_forward,all_to_Aug_2019,tutto,OBR-pooled l=0.5,a_batch,0.1381,0.7143,724,14,0.8691
+S3_forward,all_to_Feb_2020,tutto,RMS (banale),none,0.1029,,272,0,
+S3_forward,all_to_Feb_2020,tutto,RMS (banale),a_batch,0.0037,,272,0,
+S3_forward,all_to_Feb_2020,tutto,OBR-spec,none,0.2243,,272,0,
+S3_forward,all_to_Feb_2020,tutto,OBR-spec,a_batch,0.0000,,272,0,
+S3_forward,all_to_Feb_2020,tutto,OBR l=0.5,none,0.3051,,272,0,
+S3_forward,all_to_Feb_2020,tutto,OBR l=0.5,a_batch,0.0184,,272,0,
+S3_forward,all_to_Feb_2020,tutto,OBR-Hz l=0.5,none,0.2904,,272,0,
+S3_forward,all_to_Feb_2020,tutto,OBR-Hz l=0.5,a_batch,0.0074,,272,0,
+S3_forward,all_to_Feb_2020,tutto,OBR-pooled l=0.5,none,0.4081,,272,0,
+S3_forward,all_to_Feb_2020,tutto,OBR-pooled l=0.5,a_batch,0.0000,,272,0,
+S3_forward,all_to_Aug_2020,tutto,RMS (banale),none,0.1515,,99,0,
+S3_forward,all_to_Aug_2020,tutto,RMS (banale),a_batch,0.0101,,99,0,
+S3_forward,all_to_Aug_2020,tutto,OBR-spec,none,0.0707,,99,0,
+S3_forward,all_to_Aug_2020,tutto,OBR-spec,a_batch,0.0000,,99,0,
+S3_forward,all_to_Aug_2020,tutto,OBR l=0.5,none,0.1919,,99,0,
+S3_forward,all_to_Aug_2020,tutto,OBR l=0.5,a_batch,0.0303,,99,0,
+S3_forward,all_to_Aug_2020,tutto,OBR-Hz l=0.5,none,0.3232,,99,0,
+S3_forward,all_to_Aug_2020,tutto,OBR-Hz l=0.5,a_batch,0.0303,,99,0,
+S3_forward,all_to_Aug_2020,tutto,OBR-pooled l=0.5,none,0.3434,,99,0,
+S3_forward,all_to_Aug_2020,tutto,OBR-pooled l=0.5,a_batch,0.0202,,99,0,
+S3_forward,all_to_Feb_2021,tutto,RMS (banale),none,0.0000,0.1250,341,8,0.9534
+S3_forward,all_to_Feb_2021,tutto,RMS (banale),a_batch,0.0117,0.6250,341,8,0.9747
+S3_forward,all_to_Feb_2021,tutto,OBR-spec,none,0.0411,0.2500,341,8,0.7900
+S3_forward,all_to_Feb_2021,tutto,OBR-spec,a_batch,0.0381,0.5000,341,8,0.9446
+S3_forward,all_to_Feb_2021,tutto,OBR l=0.5,none,0.0440,0.1250,341,8,0.9252
+S3_forward,all_to_Feb_2021,tutto,OBR l=0.5,a_batch,0.0147,0.7500,341,8,0.9835
+S3_forward,all_to_Feb_2021,tutto,OBR-Hz l=0.5,none,0.0440,0.2500,341,8,0.9344
+S3_forward,all_to_Feb_2021,tutto,OBR-Hz l=0.5,a_batch,0.0235,0.7500,341,8,0.9908
+S3_forward,all_to_Feb_2021,tutto,OBR-pooled l=0.5,none,0.0880,0.6250,341,8,0.8585
+S3_forward,all_to_Feb_2021,tutto,OBR-pooled l=0.5,a_batch,0.0235,0.6250,341,8,0.9589
+S3_forward,all_to_Aug_2021,tutto,RMS (banale),none,0.0000,0.4444,111,9,0.9049
+S3_forward,all_to_Aug_2021,tutto,RMS (banale),a_batch,0.0000,0.0000,111,9,0.8909
+S3_forward,all_to_Aug_2021,tutto,OBR-spec,none,0.0360,0.3333,111,9,0.8689
+S3_forward,all_to_Aug_2021,tutto,OBR-spec,a_batch,0.0180,0.3333,111,9,0.9079
+S3_forward,all_to_Aug_2021,tutto,OBR l=0.5,none,0.0000,0.0000,111,9,0.9299
+S3_forward,all_to_Aug_2021,tutto,OBR l=0.5,a_batch,0.0000,0.3333,111,9,0.9039
+S3_forward,all_to_Aug_2021,tutto,OBR-Hz l=0.5,none,0.0000,0.2222,111,9,0.9409
+S3_forward,all_to_Aug_2021,tutto,OBR-Hz l=0.5,a_batch,0.0000,0.3333,111,9,0.9229
+S3_forward,all_to_Aug_2021,tutto,OBR-pooled l=0.5,none,0.0360,0.6667,111,9,0.8749
+S3_forward,all_to_Aug_2021,tutto,OBR-pooled l=0.5,a_batch,0.0180,0.4444,111,9,0.8488
+S3_forward,M01_to_Aug_2019,tutto,RMS (banale),none,0.0314,0.2857,191,7,0.7629
+S3_forward,M01_to_Aug_2019,tutto,RMS (banale),a_batch,0.0681,0.7143,191,7,0.7846
+S3_forward,M01_to_Aug_2019,tutto,OBR-spec,none,0.0000,0.0000,191,7,0.5000
+S3_forward,M01_to_Aug_2019,tutto,OBR-spec,a_batch,0.0000,0.0000,191,7,0.5000
+S3_forward,M01_to_Aug_2019,tutto,OBR l=0.5,none,0.0314,0.2857,191,7,0.7629
+S3_forward,M01_to_Aug_2019,tutto,OBR l=0.5,a_batch,0.0681,0.7143,191,7,0.7846
+S3_forward,M01_to_Aug_2019,tutto,OBR-Hz l=0.5,none,0.0314,0.2857,191,7,0.7629
+S3_forward,M01_to_Aug_2019,tutto,OBR-Hz l=0.5,a_batch,0.0681,0.7143,191,7,0.7846
+S3_forward,M01_to_Aug_2019,tutto,OBR-pooled l=0.5,none,0.0314,0.2857,191,7,0.7629
+S3_forward,M01_to_Aug_2019,tutto,OBR-pooled l=0.5,a_batch,0.0681,0.7143,191,7,0.7846
+S3_forward,M01_to_Feb_2020,tutto,RMS (banale),none,0.0862,,58,0,
+S3_forward,M01_to_Feb_2020,tutto,RMS (banale),a_batch,0.0000,,58,0,
+S3_forward,M01_to_Feb_2020,tutto,OBR-spec,none,0.0172,,58,0,
+S3_forward,M01_to_Feb_2020,tutto,OBR-spec,a_batch,0.0000,,58,0,
+S3_forward,M01_to_Feb_2020,tutto,OBR l=0.5,none,0.0000,,58,0,
+S3_forward,M01_to_Feb_2020,tutto,OBR l=0.5,a_batch,0.0000,,58,0,
+S3_forward,M01_to_Feb_2020,tutto,OBR-Hz l=0.5,none,0.0000,,58,0,
+S3_forward,M01_to_Feb_2020,tutto,OBR-Hz l=0.5,a_batch,0.0000,,58,0,
+S3_forward,M01_to_Feb_2020,tutto,OBR-pooled l=0.5,none,0.1207,,58,0,
+S3_forward,M01_to_Feb_2020,tutto,OBR-pooled l=0.5,a_batch,0.0000,,58,0,
+S3_forward,M01_to_Feb_2021,tutto,RMS (banale),none,0.1053,0.5000,152,2,0.7500
+S3_forward,M01_to_Feb_2021,tutto,RMS (banale),a_batch,0.0526,1.0000,152,2,0.9934
+S3_forward,M01_to_Feb_2021,tutto,OBR-spec,none,0.0658,0.0000,152,2,0.4572
+S3_forward,M01_to_Feb_2021,tutto,OBR-spec,a_batch,0.0000,0.0000,152,2,0.7418
+S3_forward,M01_to_Feb_2021,tutto,OBR l=0.5,none,0.1184,0.5000,152,2,0.7961
+S3_forward,M01_to_Feb_2021,tutto,OBR l=0.5,a_batch,0.0000,0.5000,152,2,0.9770
+S3_forward,M01_to_Feb_2021,tutto,OBR-Hz l=0.5,none,0.1184,0.5000,152,2,0.7796
+S3_forward,M01_to_Feb_2021,tutto,OBR-Hz l=0.5,a_batch,0.0000,0.5000,152,2,0.9803
+S3_forward,M01_to_Feb_2021,tutto,OBR-pooled l=0.5,none,0.1974,0.0000,152,2,0.4671
+S3_forward,M01_to_Feb_2021,tutto,OBR-pooled l=0.5,a_batch,0.0000,0.5000,152,2,0.9803
+S3_forward,M01_to_Aug_2021,tutto,RMS (banale),none,0.1200,1.0000,25,6,0.9800
+S3_forward,M01_to_Aug_2021,tutto,RMS (banale),a_batch,0.0800,0.3333,25,6,0.9467
+S3_forward,M01_to_Aug_2021,tutto,OBR-spec,none,0.1200,0.0000,25,6,0.6067
+S3_forward,M01_to_Aug_2021,tutto,OBR-spec,a_batch,0.0000,0.0000,25,6,0.7467
+S3_forward,M01_to_Aug_2021,tutto,OBR l=0.5,none,0.0000,0.3333,25,6,0.9933
+S3_forward,M01_to_Aug_2021,tutto,OBR l=0.5,a_batch,0.0000,0.0000,25,6,0.9533
+S3_forward,M01_to_Aug_2021,tutto,OBR-Hz l=0.5,none,0.0000,0.6667,25,6,0.9933
+S3_forward,M01_to_Aug_2021,tutto,OBR-Hz l=0.5,a_batch,0.0000,0.1667,25,6,0.9733
+S3_forward,M01_to_Aug_2021,tutto,OBR-pooled l=0.5,none,0.0800,0.8333,25,6,0.9267
+S3_forward,M01_to_Aug_2021,tutto,OBR-pooled l=0.5,a_batch,0.0000,0.0000,25,6,0.9667
+S3_forward,M02_to_Aug_2019,tutto,RMS (banale),none,0.3123,1.0000,269,4,0.9498
+S3_forward,M02_to_Aug_2019,tutto,RMS (banale),a_batch,0.0595,1.0000,269,4,1.0000
+S3_forward,M02_to_Aug_2019,tutto,OBR-spec,none,0.0000,0.0000,269,4,0.5000
+S3_forward,M02_to_Aug_2019,tutto,OBR-spec,a_batch,0.0000,0.0000,269,4,0.5000
+S3_forward,M02_to_Aug_2019,tutto,OBR l=0.5,none,0.3123,1.0000,269,4,0.9498
+S3_forward,M02_to_Aug_2019,tutto,OBR l=0.5,a_batch,0.0595,1.0000,269,4,1.0000
+S3_forward,M02_to_Aug_2019,tutto,OBR-Hz l=0.5,none,0.3123,1.0000,269,4,0.9498
+S3_forward,M02_to_Aug_2019,tutto,OBR-Hz l=0.5,a_batch,0.0595,1.0000,269,4,1.0000
+S3_forward,M02_to_Aug_2019,tutto,OBR-pooled l=0.5,none,0.3123,1.0000,269,4,0.9498
+S3_forward,M02_to_Aug_2019,tutto,OBR-pooled l=0.5,a_batch,0.0595,1.0000,269,4,1.0000
+S3_forward,M02_to_Feb_2020,tutto,RMS (banale),none,0.4824,,85,0,
+S3_forward,M02_to_Feb_2020,tutto,RMS (banale),a_batch,0.0000,,85,0,
+S3_forward,M02_to_Feb_2020,tutto,OBR-spec,none,0.6235,,85,0,
+S3_forward,M02_to_Feb_2020,tutto,OBR-spec,a_batch,0.0000,,85,0,
+S3_forward,M02_to_Feb_2020,tutto,OBR l=0.5,none,0.7412,,85,0,
+S3_forward,M02_to_Feb_2020,tutto,OBR l=0.5,a_batch,0.0000,,85,0,
+S3_forward,M02_to_Feb_2020,tutto,OBR-Hz l=0.5,none,0.7294,,85,0,
+S3_forward,M02_to_Feb_2020,tutto,OBR-Hz l=0.5,a_batch,0.0000,,85,0,
+S3_forward,M02_to_Feb_2020,tutto,OBR-pooled l=0.5,none,0.6941,,85,0,
+S3_forward,M02_to_Feb_2020,tutto,OBR-pooled l=0.5,a_batch,0.0000,,85,0,
+S3_forward,M02_to_Aug_2020,tutto,RMS (banale),none,0.0806,,62,0,
+S3_forward,M02_to_Aug_2020,tutto,RMS (banale),a_batch,0.0000,,62,0,
+S3_forward,M02_to_Aug_2020,tutto,OBR-spec,none,0.2258,,62,0,
+S3_forward,M02_to_Aug_2020,tutto,OBR-spec,a_batch,0.0000,,62,0,
+S3_forward,M02_to_Aug_2020,tutto,OBR l=0.5,none,0.1613,,62,0,
+S3_forward,M02_to_Aug_2020,tutto,OBR l=0.5,a_batch,0.0000,,62,0,
+S3_forward,M02_to_Aug_2020,tutto,OBR-Hz l=0.5,none,0.2581,,62,0,
+S3_forward,M02_to_Aug_2020,tutto,OBR-Hz l=0.5,a_batch,0.0000,,62,0,
+S3_forward,M02_to_Aug_2020,tutto,OBR-pooled l=0.5,none,0.5000,,62,0,
+S3_forward,M02_to_Aug_2020,tutto,OBR-pooled l=0.5,a_batch,0.0000,,62,0,
+S3_forward,M02_to_Feb_2021,tutto,RMS (banale),none,0.0000,1.0000,131,2,1.0000
+S3_forward,M02_to_Feb_2021,tutto,RMS (banale),a_batch,0.0000,0.5000,131,2,0.9847
+S3_forward,M02_to_Feb_2021,tutto,OBR-spec,none,0.0153,1.0000,131,2,1.0000
+S3_forward,M02_to_Feb_2021,tutto,OBR-spec,a_batch,0.0000,0.0000,131,2,1.0000
+S3_forward,M02_to_Feb_2021,tutto,OBR l=0.5,none,0.0000,0.5000,131,2,1.0000
+S3_forward,M02_to_Feb_2021,tutto,OBR l=0.5,a_batch,0.0000,0.5000,131,2,1.0000
+S3_forward,M02_to_Feb_2021,tutto,OBR-Hz l=0.5,none,0.0000,0.5000,131,2,1.0000
+S3_forward,M02_to_Feb_2021,tutto,OBR-Hz l=0.5,a_batch,0.0000,0.5000,131,2,1.0000
+S3_forward,M02_to_Feb_2021,tutto,OBR-pooled l=0.5,none,0.1298,0.5000,131,2,0.9351
+S3_forward,M02_to_Feb_2021,tutto,OBR-pooled l=0.5,a_batch,0.0000,0.5000,131,2,1.0000
+S3_forward,M02_to_Aug_2021,tutto,RMS (banale),none,0.0000,0.0000,44,1,0.7500
+S3_forward,M02_to_Aug_2021,tutto,RMS (banale),a_batch,0.0000,0.0000,44,1,0.4091
+S3_forward,M02_to_Aug_2021,tutto,OBR-spec,none,0.0455,1.0000,44,1,1.0000
+S3_forward,M02_to_Aug_2021,tutto,OBR-spec,a_batch,0.0000,0.0000,44,1,1.0000
+S3_forward,M02_to_Aug_2021,tutto,OBR l=0.5,none,0.0000,1.0000,44,1,1.0000
+S3_forward,M02_to_Aug_2021,tutto,OBR l=0.5,a_batch,0.0000,0.0000,44,1,1.0000
+S3_forward,M02_to_Aug_2021,tutto,OBR-Hz l=0.5,none,0.0000,1.0000,44,1,1.0000
+S3_forward,M02_to_Aug_2021,tutto,OBR-Hz l=0.5,a_batch,0.0000,0.0000,44,1,1.0000
+S3_forward,M02_to_Aug_2021,tutto,OBR-pooled l=0.5,none,0.3864,1.0000,44,1,0.9773
+S3_forward,M02_to_Aug_2021,tutto,OBR-pooled l=0.5,a_batch,0.0455,1.0000,44,1,1.0000
+S3_forward,M03_to_Feb_2020,tutto,RMS (banale),none,0.0698,,129,0,
+S3_forward,M03_to_Feb_2020,tutto,RMS (banale),a_batch,0.0155,,129,0,
+S3_forward,M03_to_Feb_2020,tutto,OBR-spec,none,0.6977,,129,0,
+S3_forward,M03_to_Feb_2020,tutto,OBR-spec,a_batch,0.0000,,129,0,
+S3_forward,M03_to_Feb_2020,tutto,OBR l=0.5,none,0.5426,,129,0,
+S3_forward,M03_to_Feb_2020,tutto,OBR l=0.5,a_batch,0.0000,,129,0,
+S3_forward,M03_to_Feb_2020,tutto,OBR-Hz l=0.5,none,0.4574,,129,0,
+S3_forward,M03_to_Feb_2020,tutto,OBR-Hz l=0.5,a_batch,0.0000,,129,0,
+S3_forward,M03_to_Feb_2020,tutto,OBR-pooled l=0.5,none,0.5426,,129,0,
+S3_forward,M03_to_Feb_2020,tutto,OBR-pooled l=0.5,a_batch,0.0000,,129,0,
+S3_forward,M03_to_Aug_2020,tutto,RMS (banale),none,0.0811,,37,0,
+S3_forward,M03_to_Aug_2020,tutto,RMS (banale),a_batch,0.0000,,37,0,
+S3_forward,M03_to_Aug_2020,tutto,OBR-spec,none,0.0811,,37,0,
+S3_forward,M03_to_Aug_2020,tutto,OBR-spec,a_batch,0.0000,,37,0,
+S3_forward,M03_to_Aug_2020,tutto,OBR l=0.5,none,0.0811,,37,0,
+S3_forward,M03_to_Aug_2020,tutto,OBR l=0.5,a_batch,0.0000,,37,0,
+S3_forward,M03_to_Aug_2020,tutto,OBR-Hz l=0.5,none,0.0270,,37,0,
+S3_forward,M03_to_Aug_2020,tutto,OBR-Hz l=0.5,a_batch,0.0000,,37,0,
+S3_forward,M03_to_Aug_2020,tutto,OBR-pooled l=0.5,none,0.0811,,37,0,
+S3_forward,M03_to_Aug_2020,tutto,OBR-pooled l=0.5,a_batch,0.0000,,37,0,
+S3_forward,M03_to_Feb_2021,tutto,RMS (banale),none,0.0345,0.5000,58,4,0.9267
+S3_forward,M03_to_Feb_2021,tutto,RMS (banale),a_batch,0.0172,0.7500,58,4,0.9138
+S3_forward,M03_to_Feb_2021,tutto,OBR-spec,none,0.0000,0.2500,58,4,0.9095
+S3_forward,M03_to_Feb_2021,tutto,OBR-spec,a_batch,0.0000,0.0000,58,4,0.9871
+S3_forward,M03_to_Feb_2021,tutto,OBR l=0.5,none,0.0000,0.5000,58,4,0.8966
+S3_forward,M03_to_Feb_2021,tutto,OBR l=0.5,a_batch,0.0000,0.5000,58,4,0.9698
+S3_forward,M03_to_Feb_2021,tutto,OBR-Hz l=0.5,none,0.0000,0.2500,58,4,0.8621
+S3_forward,M03_to_Feb_2021,tutto,OBR-Hz l=0.5,a_batch,0.0000,0.5000,58,4,0.9741
+S3_forward,M03_to_Feb_2021,tutto,OBR-pooled l=0.5,none,0.3103,0.7500,58,4,0.8491
+S3_forward,M03_to_Feb_2021,tutto,OBR-pooled l=0.5,a_batch,0.0345,0.7500,58,4,0.9698
+S3_forward,M03_to_Aug_2021,tutto,RMS (banale),none,0.0000,0.0000,42,2,0.8333
+S3_forward,M03_to_Aug_2021,tutto,RMS (banale),a_batch,0.0238,0.0000,42,2,0.8095
+S3_forward,M03_to_Aug_2021,tutto,OBR-spec,none,0.0238,0.0000,42,2,0.4643
+S3_forward,M03_to_Aug_2021,tutto,OBR-spec,a_batch,0.0000,0.0000,42,2,0.8929
+S3_forward,M03_to_Aug_2021,tutto,OBR l=0.5,none,0.0000,0.0000,42,2,0.5833
+S3_forward,M03_to_Aug_2021,tutto,OBR l=0.5,a_batch,0.0000,0.0000,42,2,0.8452
+S3_forward,M03_to_Aug_2021,tutto,OBR-Hz l=0.5,none,0.0476,0.5000,42,2,0.6071
+S3_forward,M03_to_Aug_2021,tutto,OBR-Hz l=0.5,a_batch,0.0000,0.5000,42,2,0.8571
+S3_forward,M03_to_Aug_2021,tutto,OBR-pooled l=0.5,none,0.1667,0.5000,42,2,0.6786
+S3_forward,M03_to_Aug_2021,tutto,OBR-pooled l=0.5,a_batch,0.0714,0.5000,42,2,0.8214
+S4_factorial,heldout_M01,macchina,RMS (banale),none,0.0032,0.1154,308,26,0.8588
+S4_factorial,heldout_M01,macchina,RMS (banale),a_batch,0.0065,0.3462,308,26,0.8750
+S4_factorial,heldout_M01,macchina+tempo,RMS (banale),none,0.0282,0.1250,177,8,0.9612
+S4_factorial,heldout_M01,macchina+tempo,RMS (banale),a_batch,0.0621,0.8750,177,8,0.9682
+S4_factorial,heldout_M01,tempo,RMS (banale),none,0.0374,0.2222,374,9,0.8146
+S4_factorial,heldout_M01,tempo,RMS (banale),a_batch,0.0267,0.1111,374,9,0.8342
+S4_factorial,heldout_M01,ID,RMS (banale),none,0.0177,0.0741,226,27,0.8248
+S4_factorial,heldout_M01,ID,RMS (banale),a_batch,0.0177,0.0741,226,27,0.8032
+S4_factorial,heldout_M01,macchina,OBR-spec,none,0.0584,0.1923,308,26,0.5949
+S4_factorial,heldout_M01,macchina,OBR-spec,a_batch,0.0000,0.0000,308,26,0.8463
+S4_factorial,heldout_M01,macchina+tempo,OBR-spec,none,0.1130,0.0000,177,8,0.6441
+S4_factorial,heldout_M01,macchina+tempo,OBR-spec,a_batch,0.0000,0.1250,177,8,0.9696
+S4_factorial,heldout_M01,tempo,OBR-spec,none,0.0829,0.2222,374,9,0.7326
+S4_factorial,heldout_M01,tempo,OBR-spec,a_batch,0.0027,0.2222,374,9,0.7617
+S4_factorial,heldout_M01,ID,OBR-spec,none,0.0221,0.1481,226,27,0.8941
+S4_factorial,heldout_M01,ID,OBR-spec,a_batch,0.0088,0.0741,226,27,0.8831
+S4_factorial,heldout_M01,macchina,OBR l=0.5,none,0.0455,0.1538,308,26,0.8082
+S4_factorial,heldout_M01,macchina,OBR l=0.5,a_batch,0.0000,0.0769,308,26,0.9261
+S4_factorial,heldout_M01,macchina+tempo,OBR l=0.5,none,0.1130,0.2500,177,8,0.8008
+S4_factorial,heldout_M01,macchina+tempo,OBR l=0.5,a_batch,0.0113,0.3750,177,8,0.9753
+S4_factorial,heldout_M01,tempo,OBR l=0.5,none,0.0722,0.2222,374,9,0.8226
+S4_factorial,heldout_M01,tempo,OBR l=0.5,a_batch,0.0027,0.1111,374,9,0.8660
+S4_factorial,heldout_M01,ID,OBR l=0.5,none,0.0088,0.2963,226,27,0.9097
+S4_factorial,heldout_M01,ID,OBR l=0.5,a_batch,0.0088,0.0000,226,27,0.8965
+S4_factorial,heldout_M01,macchina,OBR-Hz l=0.5,none,0.0455,0.1538,308,26,0.8278
+S4_factorial,heldout_M01,macchina,OBR-Hz l=0.5,a_batch,0.0000,0.0000,308,26,0.9309
+S4_factorial,heldout_M01,macchina+tempo,OBR-Hz l=0.5,none,0.1130,0.2500,177,8,0.7507
+S4_factorial,heldout_M01,macchina+tempo,OBR-Hz l=0.5,a_batch,0.0113,0.5000,177,8,0.9760
+S4_factorial,heldout_M01,tempo,OBR-Hz l=0.5,none,0.0856,0.2222,374,9,0.8348
+S4_factorial,heldout_M01,tempo,OBR-Hz l=0.5,a_batch,0.0000,0.0000,374,9,0.8901
+S4_factorial,heldout_M01,ID,OBR-Hz l=0.5,none,0.0088,0.2963,226,27,0.9127
+S4_factorial,heldout_M01,ID,OBR-Hz l=0.5,a_batch,0.0088,0.0741,226,27,0.8976
+S4_factorial,heldout_M01,macchina,OBR-pooled l=0.5,none,0.4416,0.5000,308,26,0.5509
+S4_factorial,heldout_M01,macchina,OBR-pooled l=0.5,a_batch,0.0000,0.0000,308,26,0.8614
+S4_factorial,heldout_M01,macchina+tempo,OBR-pooled l=0.5,none,0.4689,0.3750,177,8,0.5318
+S4_factorial,heldout_M01,macchina+tempo,OBR-pooled l=0.5,a_batch,0.0508,0.6250,177,8,0.9619
+S4_factorial,heldout_M01,tempo,OBR-pooled l=0.5,none,0.2273,0.6667,374,9,0.7350
+S4_factorial,heldout_M01,tempo,OBR-pooled l=0.5,a_batch,0.0107,0.4444,374,9,0.8633
+S4_factorial,heldout_M01,ID,OBR-pooled l=0.5,none,0.0221,0.4074,226,27,0.9305
+S4_factorial,heldout_M01,ID,OBR-pooled l=0.5,a_batch,0.0133,0.4815,226,27,0.9215
+S4_factorial,heldout_M02,ID,RMS (banale),none,0.0345,0.0690,203,29,0.7450
+S4_factorial,heldout_M02,ID,RMS (banale),a_batch,0.0197,0.1379,203,29,0.7055
+S4_factorial,heldout_M02,tempo,RMS (banale),none,0.0605,0.4286,314,14,0.9195
+S4_factorial,heldout_M02,tempo,RMS (banale),a_batch,0.0860,0.8571,314,14,0.9277
+S4_factorial,heldout_M02,macchina+tempo,RMS (banale),none,0.1055,1.0000,237,3,0.9550
+S4_factorial,heldout_M02,macchina+tempo,RMS (banale),a_batch,0.1561,0.6667,237,3,0.8959
+S4_factorial,heldout_M02,macchina,RMS (banale),none,0.0447,0.2500,380,24,0.8479
+S4_factorial,heldout_M02,macchina,RMS (banale),a_batch,0.1237,0.9167,380,24,0.8990
+S4_factorial,heldout_M02,ID,OBR-spec,none,0.0099,0.3448,203,29,0.9185
+S4_factorial,heldout_M02,ID,OBR-spec,a_batch,0.0000,0.0690,203,29,0.9308
+S4_factorial,heldout_M02,tempo,OBR-spec,none,0.0510,0.3571,314,14,0.8967
+S4_factorial,heldout_M02,tempo,OBR-spec,a_batch,0.0000,0.2857,314,14,0.9443
+S4_factorial,heldout_M02,macchina+tempo,OBR-spec,none,0.1646,0.3333,237,3,0.7454
+S4_factorial,heldout_M02,macchina+tempo,OBR-spec,a_batch,0.0127,0.6667,237,3,0.7581
+S4_factorial,heldout_M02,macchina,OBR-spec,none,0.0816,0.5000,380,24,0.7632
+S4_factorial,heldout_M02,macchina,OBR-spec,a_batch,0.0289,0.4583,380,24,0.8954
+S4_factorial,heldout_M02,ID,OBR l=0.5,none,0.0246,0.4138,203,29,0.9338
+S4_factorial,heldout_M02,ID,OBR l=0.5,a_batch,0.0148,0.2069,203,29,0.9134
+S4_factorial,heldout_M02,tempo,OBR l=0.5,none,0.0541,0.7857,314,14,0.9509
+S4_factorial,heldout_M02,tempo,OBR l=0.5,a_batch,0.0382,0.6429,314,14,0.9403
+S4_factorial,heldout_M02,macchina+tempo,OBR l=0.5,none,0.4515,1.0000,237,3,0.8228
+S4_factorial,heldout_M02,macchina+tempo,OBR l=0.5,a_batch,0.0717,0.6667,237,3,0.9550
+S4_factorial,heldout_M02,macchina,OBR l=0.5,none,0.2737,0.6250,380,24,0.8292
+S4_factorial,heldout_M02,macchina,OBR l=0.5,a_batch,0.1237,0.8750,380,24,0.9243
+S4_factorial,heldout_M02,ID,OBR-Hz l=0.5,none,0.0591,0.6897,203,29,0.9270
+S4_factorial,heldout_M02,ID,OBR-Hz l=0.5,a_batch,0.0197,0.3793,203,29,0.8986
+S4_factorial,heldout_M02,tempo,OBR-Hz l=0.5,none,0.0828,0.7857,314,14,0.9388
+S4_factorial,heldout_M02,tempo,OBR-Hz l=0.5,a_batch,0.0350,0.7143,314,14,0.9481
+S4_factorial,heldout_M02,macchina+tempo,OBR-Hz l=0.5,none,0.4599,1.0000,237,3,0.8256
+S4_factorial,heldout_M02,macchina+tempo,OBR-Hz l=0.5,a_batch,0.1013,1.0000,237,3,0.9634
+S4_factorial,heldout_M02,macchina,OBR-Hz l=0.5,none,0.3211,0.7917,380,24,0.8418
+S4_factorial,heldout_M02,macchina,OBR-Hz l=0.5,a_batch,0.1368,0.8750,380,24,0.9235
+S4_factorial,heldout_M02,ID,OBR-pooled l=0.5,none,0.0197,0.3448,203,29,0.9370
+S4_factorial,heldout_M02,ID,OBR-pooled l=0.5,a_batch,0.0099,0.3103,203,29,0.9580
+S4_factorial,heldout_M02,tempo,OBR-pooled l=0.5,none,0.2038,0.6429,314,14,0.8010
+S4_factorial,heldout_M02,tempo,OBR-pooled l=0.5,a_batch,0.0191,0.4286,314,14,0.9272
+S4_factorial,heldout_M02,macchina+tempo,OBR-pooled l=0.5,none,0.3924,1.0000,237,3,0.8833
+S4_factorial,heldout_M02,macchina+tempo,OBR-pooled l=0.5,a_batch,0.0253,0.6667,237,3,0.9634
+S4_factorial,heldout_M02,macchina,OBR-pooled l=0.5,none,0.3737,0.6250,380,24,0.6230
+S4_factorial,heldout_M02,macchina,OBR-pooled l=0.5,a_batch,0.0605,0.6250,380,24,0.9313
+S4_factorial,heldout_M03,ID,RMS (banale),none,0.0102,0.2800,197,50,0.9067
+S4_factorial,heldout_M03,ID,RMS (banale),a_batch,0.0000,0.0200,197,50,0.8907
+S4_factorial,heldout_M03,tempo,RMS (banale),none,0.0507,0.4545,414,11,0.9231
+S4_factorial,heldout_M03,tempo,RMS (banale),a_batch,0.0169,0.1818,414,11,0.9363
+S4_factorial,heldout_M03,macchina,RMS (banale),none,0.1425,0.6667,393,3,0.8668
+S4_factorial,heldout_M03,macchina,RMS (banale),a_batch,0.0000,0.0000,393,3,0.8058
+S4_factorial,heldout_M03,macchina+tempo,RMS (banale),none,0.0365,0.5000,137,6,0.9404
+S4_factorial,heldout_M03,macchina+tempo,RMS (banale),a_batch,0.0000,0.1667,137,6,0.8759
+S4_factorial,heldout_M03,ID,OBR-spec,none,0.0305,0.3600,197,50,0.8353
+S4_factorial,heldout_M03,ID,OBR-spec,a_batch,0.0000,0.0600,197,50,0.8626
+S4_factorial,heldout_M03,tempo,OBR-spec,none,0.1304,0.2727,414,11,0.6963
+S4_factorial,heldout_M03,tempo,OBR-spec,a_batch,0.0556,0.6364,414,11,0.9293
+S4_factorial,heldout_M03,macchina,OBR-spec,none,0.3079,0.6667,393,3,0.7930
+S4_factorial,heldout_M03,macchina,OBR-spec,a_batch,0.0254,0.6667,393,3,0.8058
+S4_factorial,heldout_M03,macchina+tempo,OBR-spec,none,0.2263,0.6667,137,6,0.8114
+S4_factorial,heldout_M03,macchina+tempo,OBR-spec,a_batch,0.0438,0.1667,137,6,0.9075
+S4_factorial,heldout_M03,ID,OBR l=0.5,none,0.0152,0.3200,197,50,0.9252
+S4_factorial,heldout_M03,ID,OBR l=0.5,a_batch,0.0000,0.0000,197,50,0.9099
+S4_factorial,heldout_M03,tempo,OBR l=0.5,none,0.0918,0.3636,414,11,0.8079
+S4_factorial,heldout_M03,tempo,OBR l=0.5,a_batch,0.0266,0.1818,414,11,0.9249
+S4_factorial,heldout_M03,macchina,OBR l=0.5,none,0.2265,1.0000,393,3,0.8533
+S4_factorial,heldout_M03,macchina,OBR l=0.5,a_batch,0.0000,0.0000,393,3,0.8049
+S4_factorial,heldout_M03,macchina+tempo,OBR l=0.5,none,0.2190,0.8333,137,6,0.8151
+S4_factorial,heldout_M03,macchina+tempo,OBR l=0.5,a_batch,0.0000,0.1667,137,6,0.8942
+S4_factorial,heldout_M03,ID,OBR-Hz l=0.5,none,0.0152,0.2800,197,50,0.9180
+S4_factorial,heldout_M03,ID,OBR-Hz l=0.5,a_batch,0.0000,0.0200,197,50,0.9055
+S4_factorial,heldout_M03,tempo,OBR-Hz l=0.5,none,0.0845,0.3636,414,11,0.7978
+S4_factorial,heldout_M03,tempo,OBR-Hz l=0.5,a_batch,0.0266,0.1818,414,11,0.9260
+S4_factorial,heldout_M03,macchina,OBR-Hz l=0.5,none,0.2137,0.6667,393,3,0.8210
+S4_factorial,heldout_M03,macchina,OBR-Hz l=0.5,a_batch,0.0000,0.0000,393,3,0.8007
+S4_factorial,heldout_M03,macchina+tempo,OBR-Hz l=0.5,none,0.2190,0.3333,137,6,0.7920
+S4_factorial,heldout_M03,macchina+tempo,OBR-Hz l=0.5,a_batch,0.0000,0.0000,137,6,0.8978
+S4_factorial,heldout_M03,ID,OBR-pooled l=0.5,none,0.0305,0.6200,197,50,0.9627
+S4_factorial,heldout_M03,ID,OBR-pooled l=0.5,a_batch,0.0000,0.3400,197,50,0.9664
+S4_factorial,heldout_M03,tempo,OBR-pooled l=0.5,none,0.3720,0.8182,414,11,0.8245
+S4_factorial,heldout_M03,tempo,OBR-pooled l=0.5,a_batch,0.0435,0.3636,414,11,0.8884
+S4_factorial,heldout_M03,macchina,OBR-pooled l=0.5,none,0.7379,0.6667,393,3,0.6438
+S4_factorial,heldout_M03,macchina,OBR-pooled l=0.5,a_batch,0.0127,0.0000,393,3,0.7795
+S4_factorial,heldout_M03,macchina+tempo,OBR-pooled l=0.5,none,0.7372,0.8333,137,6,0.7397
+S4_factorial,heldout_M03,macchina+tempo,OBR-pooled l=0.5,a_batch,0.0000,0.0000,137,6,0.9258
+S5_tnani,a_machine,tutto,RMS (banale),none,0.0728,0.4762,769,21,0.8085
+S5_tnani,a_machine,tutto,RMS (banale),a_batch,0.0013,0.0000,769,21,0.8033
+S5_tnani,a_machine,tutto,OBR-spec,none,0.3043,0.3333,769,21,0.6187
+S5_tnani,a_machine,tutto,OBR-spec,a_batch,0.0182,0.1429,769,21,0.7049
+S5_tnani,a_machine,tutto,OBR l=0.5,none,0.2445,0.5714,769,21,0.7405
+S5_tnani,a_machine,tutto,OBR l=0.5,a_batch,0.0000,0.0000,769,21,0.8318
+S5_tnani,a_machine,tutto,OBR-Hz l=0.5,none,0.2016,0.5238,769,21,0.7483
+S5_tnani,a_machine,tutto,OBR-Hz l=0.5,a_batch,0.0000,0.0000,769,21,0.8323
+S5_tnani,a_machine,tutto,OBR-pooled l=0.5,none,0.5891,0.7143,769,21,0.6634
+S5_tnani,a_machine,tutto,OBR-pooled l=0.5,a_batch,0.0000,0.0476,769,21,0.6992
+S5_tnani,b_time,tutto,RMS (banale),none,0.0051,0.1556,394,45,0.8103
+S5_tnani,b_time,tutto,RMS (banale),a_batch,0.0355,0.3778,394,45,0.8539
+S5_tnani,b_time,tutto,OBR-spec,none,0.0051,0.0889,394,45,0.8411
+S5_tnani,b_time,tutto,OBR-spec,a_batch,0.0051,0.0444,394,45,0.8636
+S5_tnani,b_time,tutto,OBR l=0.5,none,0.0051,0.1778,394,45,0.8500
+S5_tnani,b_time,tutto,OBR l=0.5,a_batch,0.0152,0.1778,394,45,0.9158
+S5_tnani,b_time,tutto,OBR-Hz l=0.5,none,0.0025,0.1556,394,45,0.8525
+S5_tnani,b_time,tutto,OBR-Hz l=0.5,a_batch,0.0152,0.2889,394,45,0.9171
+S5_tnani,b_time,tutto,OBR-pooled l=0.5,none,0.0051,0.2000,394,45,0.9054
+S5_tnani,b_time,tutto,OBR-pooled l=0.5,a_batch,0.0127,0.4000,394,45,0.9395
+S5_tnani,c_operation,tutto,RMS (banale),none,0.0276,0.3200,616,25,0.8190
+S5_tnani,c_operation,tutto,RMS (banale),a_batch,0.0244,0.3600,616,25,0.8632
+S5_tnani,c_operation,tutto,OBR-spec,none,0.0097,0.1600,616,25,0.6386
+S5_tnani,c_operation,tutto,OBR-spec,a_batch,0.0049,0.1600,616,25,0.6709
+S5_tnani,c_operation,tutto,OBR l=0.5,none,0.0130,0.0800,616,25,0.8321
+S5_tnani,c_operation,tutto,OBR l=0.5,a_batch,0.0000,0.0000,616,25,0.8658
+S5_tnani,c_operation,tutto,OBR-Hz l=0.5,none,0.0179,0.0800,616,25,0.8383
+S5_tnani,c_operation,tutto,OBR-Hz l=0.5,a_batch,0.0016,0.1200,616,25,0.8738
+S5_tnani,c_operation,tutto,OBR-pooled l=0.5,none,0.0357,0.3600,616,25,0.8590
+S5_tnani,c_operation,tutto,OBR-pooled l=0.5,a_batch,0.0471,0.4800,616,25,0.8696

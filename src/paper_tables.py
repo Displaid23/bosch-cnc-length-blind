@@ -164,9 +164,46 @@ Method & S0 & S1 & S2 & S3 & S4 & S5 & S0 & S1 & S2 & S3 & S4 & S0 & S1 & S2 & S
 """)
 
 
+def tab_obr():
+    """Detector spettrale con covarianza entro unità (risultati/obr, run_obr.py)."""
+    m = pd.read_csv(ROOT / "risultati" / "obr" / "metriche.csv")
+    m = m[m.cell != "ID"]
+    # S0 (in distribuzione) senza adattamento, come nel resto del paper; gli split con
+    # shift con a_batch
+    m = m[((m.split == "S0_random") & (m.strategy == "none"))
+          | ((m.split != "S0_random") & (m.strategy == "a_batch"))]
+    g = m.groupby(["method", "split"])[["auroc", "fpr_tau", "tpr_tau"]].mean()
+    held = ["S1_lomo", "S4_factorial", "S5_tnani"]
+    lab = [("OBR l=0.5", "SWC"), ("OBR-Hz l=0.5", "\quad Hz bands, nominal speed"),
+           ("OBR-pooled l=0.5", "\quad pooled covariance"),
+           ("OBR-spec", "\quad spectral component only"), ("RMS (banale)", "RMS (trivial)")]
+    rows = []
+    for k, name in lab:
+        a = [f3(g.loc[(k, sp), "auroc"]) for sp in ["S0_random"] + held + ["S2_lopo", "S3_forward"]]
+        h = g.loc[k].loc[held]
+        rows.append(" & ".join([name] + a + [f3(h.auroc.mean()), pct(h.fpr_tau.mean()),
+                                             pct(h.tpr_tau.mean())]) + r" \\")
+    write("tab_obr.tex", r"""\begin{table*}[t]
+\centering
+\caption{Spectral-shape detector with within-unit covariance (SWC) and its ablations: AUROC per split (S0 without adaptation, the other splits with a\_batch; S4: mean of the three out-of-distribution cells). S2 and S3 were used for development and are shown for reference only. Right: mean over the held-out splits S1, S4 and S5 of AUROC, FPR($\tau$) and TPR($\tau$) in \%.}
+\label{tab:obr}
+\small
+\begin{tabular}{l r rrr rr rrr}
+\hline\hline
+ & ID & \multicolumn{3}{c}{Held out} & \multicolumn{2}{c}{Development} & \multicolumn{3}{c}{Mean S1, S4, S5} \\
+Method & S0 & S1 & S4 & S5 & S2 & S3 & AUROC & FPR & TPR \\
+\hline
+""" + "\n".join(rows) + r"""
+\hline\hline
+\end{tabular}
+\end{table*}
+""")
+
+
 if __name__ == "__main__":
     tab_main()
     tab_s4()
     tab_adapt()
     tab_full()
+    tab_obr()
     print("ok")
