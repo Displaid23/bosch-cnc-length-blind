@@ -75,7 +75,7 @@ def cmd_kcausale():
 # ------------------------------------------------------------------ score
 def load_scores():
     sc = pd.concat([pd.read_csv(f) for f in sorted(CACHE.glob("scores_*.csv*"))
-                    if not any(k in f.name for k in ("lee", "deep2")) and "_b" not in f.stem], ignore_index=True)
+                    if not any(k in f.name for k in ("deep2",)) and "_b" not in f.stem], ignore_index=True)
     if "seed" not in sc:
         sc["seed"] = 0
     sc["seed"] = sc.seed.fillna(0)
@@ -222,7 +222,7 @@ def cmd_spearman():
 def cmd_pooling():
     r = pd.read_csv(ROOT / "risultati" / "baseline" / "riepilogo_metodo_split.csv")
     r = r[(r.cond == "N1") & r.split.isin(OOD + ["S4_factorial", "S0_random"])]
-    r = r[~r.method.str.contains(r"\+TN|durata|periodo|Lee|RMS", regex=True)]
+    r = r[~r.method.str.contains(r"\+TN|durata|periodo|RMS", regex=True)]
     r["q90"] = r.method.str.contains("q90")
     r["base"] = r.method.str.replace(" (q90)", "", regex=False)
     p = r.pivot_table(index=["base", "split"], columns="q90", values="auroc").dropna()
@@ -241,7 +241,7 @@ def cmd_misto():
     inv = inv_()
     ro = row_of(inv)
     sc = pd.concat([pd.read_csv(f) for f in sorted(CACHE.glob("scores_*.csv*"))
-                    if not any(k in f.name for k in ("lee", "deep2", "dtw", "erm", "TN", "CORAL"))
+                    if not any(k in f.name for k in ("deep2", "dtw", "erm", "TN", "CORAL"))
                     and "_b" not in f.stem], ignore_index=True)
     sc = sc[(sc.cond == "N1") & (sc.split == "S4_factorial")
             & ~sc.method.str.contains(r"q90|durata|periodo", regex=True)]

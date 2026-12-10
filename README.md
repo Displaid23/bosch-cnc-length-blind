@@ -61,7 +61,6 @@ Run from the repository root, one GPU job at a time. Each script documents its i
 3. **Detectors:**
    - classical: `src/run_classic.py --cond N1 N0`, then `--cond VMD N1+VMD`; `--tn` and `--coral` for feature-level adaptation;
    - deep (five seeds each): `src/run_deep.py --seeds 0 1 2 3 4`, `src/run_deep2.py --seeds 0 1 2 3 4` (USAD, PatchCore), `src/run_dtw_erm.py dtw|erm --seeds 0 1 2 3 4`;
-   - re-implementation of Lee et al. (2025): `src/run_lee.py --modo N1 --seeds 0 1 2 3 4` and `--modo lee` on S1;
    - AdaBN variant of the deep models: `src/run_adabn.py`, then `--riepilogo`.
 4. **Adaptation and summaries:** `src/adapt.py`, `src/summarize.py`.
 5. **Confirmatory tests H2–H5:** `src/tests_formali.py`.

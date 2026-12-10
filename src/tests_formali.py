@@ -18,9 +18,9 @@ from summarize import B, load  # noqa: E402
 
 OOD = {"S1_lomo": "macchina", "S2_lopo": "periodo", "S3_forward": "futuro"}
 BANALI = ["durata", "RMS", "periodo"]
-# fuori dalle famiglie confermative: baseline banali e la ri-implementazione di Lee 2025,
+# fuori dalle famiglie confermative: baseline banali e i metodi
 # aggiunti dopo la definizione delle famiglie confermative (USAD, PatchCore, NN-DTW, riferimento supervisionato ERM), riportati a parte
-ESCLUSI = BANALI + ["Lee2025", "USAD", "PatchCore", "NN-DTW", "ERM"]
+ESCLUSI = BANALI + ["USAD", "PatchCore", "NN-DTW", "ERM"]
 RNG = np.random.default_rng(0)
 
 
