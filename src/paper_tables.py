@@ -47,7 +47,7 @@ def tab_main():
                                + [pct(f.loc[m, s]) for s in SPL[:5]]) + r" \\")
     write("tab_main.tex", r"""\begin{table*}[t]
 \centering
-\caption{Length-blind (N1) results per split: AUROC per recording and false-positive rate (\%) at the source threshold $\tau$ (nominal 1\%). Mean over folds (S3: pooled-machine folds); deep models averaged over five seeds. S0 is in-distribution; S1 new machine; S2 held-out period; S3 next period; S4 pooled test set of the four factorial cells (in-distribution and shifted together; cells in Table~\ref{tab:s4}); S5 approximation of the splits suggested by \protect\citeA{tnani2022smart}. IF: isolation forest. Classical detectors use N1 features unless marked [VMD]; all 21 detectors of the confirmatory family are in Table~\ref{tab:full}.}
+\caption{Length-blind (N1) results per split: AUROC per recording and false-positive rate (\%) at the source threshold $\tau$ (nominal 1\%). Mean over folds (S3: pooled-machine folds); deep models averaged over five seeds. S0 is in-distribution; S1 new machine; S2 held-out period; S3 next period; S4 pooled test set of the four factorial cells (in-distribution and shifted together; cells in Table~\ref{tab:s4}); S5 approximation of the splits suggested by \protect\citeA{tnani2022smart}. IF: isolation forest. Classical detectors use N1 features unless marked [VMD]; all 21 detectors of the main family are in Table~\ref{tab:full}.}
 \label{tab:main}
 \small
 \begin{tabular}{l rrrrrr rrrrr}
@@ -149,7 +149,7 @@ def tab_full():
                                + [f3(g.loc[m, s]) for s in SPL[:4]]) + r" \\")
     write("tab_full.tex", r"""\begin{table*}[t]
 \centering
-\caption{All 21 detectors of the confirmatory family and the RMS baseline under N1 (same aggregation as Table~\ref{tab:main}): AUROC, FPR($\tau$) in \% and AUPRC gain over prevalence. Feature sets: N1 (none), [VMD], [N1+VMD].}
+\caption{All 21 detectors of the main family and the RMS baseline under N1 (same aggregation as Table~\ref{tab:main}): AUROC, FPR($\tau$) in \% and AUPRC gain over prevalence. Feature sets: N1 (none), [VMD], [N1+VMD].}
 \label{tab:full}
 \footnotesize
 \setlength{\tabcolsep}{3.5pt}

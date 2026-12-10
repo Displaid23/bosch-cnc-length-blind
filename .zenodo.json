@@ -3,12 +3,31 @@
   "description": "Frozen splits (with SHA-256 hashes), code and aggregated results for the paper 'Shortcuts, Shifts and False Alarms in Semi-Supervised Vibration Anomaly Detection on the Bosch CNC Machining Dataset'. The dataset itself is not included; it is available from its authors under CC-BY-4.0.",
   "upload_type": "software",
   "creators": [
-    {"name": "Bono, Francesco Morgan", "affiliation": "Department of Mechanical Engineering, Politecnico di Milano"},
-    {"name": "Cinquemani, Simone", "affiliation": "Department of Mechanical Engineering, Politecnico di Milano"}
+    {
+      "name": "Bono, Francesco Morgan",
+      "affiliation": "Department of Mechanical Engineering, Politecnico di Milano",
+      "orcid": "0000-0002-6206-593X"
+    },
+    {
+      "name": "Cinquemani, Simone",
+      "affiliation": "Department of Mechanical Engineering, Politecnico di Milano",
+      "orcid": "0000-0001-9296-0874"
+    }
   ],
   "license": "MIT",
-  "keywords": ["anomaly detection", "vibration monitoring", "CNC machining", "domain shift", "shortcut learning", "benchmark"],
+  "keywords": [
+    "anomaly detection",
+    "vibration monitoring",
+    "CNC machining",
+    "domain shift",
+    "shortcut learning",
+    "benchmark"
+  ],
   "related_identifiers": [
-    {"identifier": "https://github.com/boschresearch/CNC_Machining", "relation": "isDerivedFrom", "resource_type": "dataset"}
+    {
+      "identifier": "https://github.com/boschresearch/CNC_Machining",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    }
   ]
 }
