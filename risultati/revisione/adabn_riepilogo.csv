@@ -1,0 +1,6 @@
+,auroc,auroc,auroc,auroc,fpr,fpr,fpr,fpr,tpr,tpr,tpr,tpr
+v,BN a_batch,BN none,BN+AdaBN a_batch,BN+AdaBN none,BN a_batch,BN none,BN+AdaBN a_batch,BN+AdaBN none,BN a_batch,BN none,BN+AdaBN a_batch,BN+AdaBN none
+meth,,,,,,,,,,,,
+CAE1D,0.8402,0.8176,0.8618,0.8252,0.0225,0.0501,0.0215,0.0662,0.3024,0.2343,0.3497,0.2835
+DeepSVDD,0.8724,0.8622,0.8180,0.7500,0.0230,0.0880,0.0163,0.3482,0.4209,0.4696,0.2985,0.6700
+GANomaly,0.6727,0.6865,0.6712,0.6032,0.0249,0.0797,0.0234,0.1784,0.1786,0.2651,0.1577,0.2430
